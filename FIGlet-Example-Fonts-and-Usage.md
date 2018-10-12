@@ -1,4 +1,5 @@
-The following list is an example of the output of all the fonts available in FIGlet.
+The following list is an example of the output of all the fonts available
+in FIGlet.
 
 - [Font Usage](#font-usage)
 - [Font Examples](#font-examples)
@@ -169,7 +170,8 @@ The following list is an example of the output of all the fonts available in FIG
 
 ## Font Usage
 
-If you would like to use any of these fonts, simply specify the `-f` flag followed by the font name from within your terminal window.
+If you would like to use any of these fonts, simply specify the
+`-f` flag followed by the font name from within your terminal window.
 
 Here is an example output using the `stop` font:
 
@@ -184,21 +186,22 @@ $ figlet -f stop Hello, world!
                        |/
 ```
 
-And another using the `fuzzy` font:
+And another using the `slant` font:
 
 ```console
-$ figlet -f fuzzy Hello, world!
-.-..-.      .-.  .-.                                 .-.     .-..-.
-: :; :      : :  : :                                 : :     : :: :
-:    : .--. : :  : :   .--.      .-..-..-. .--. .--. : :   .-' :: :
-: :: :' '_.': :_ : :_ ' .; : _   : `; `; :' .; :: ..': :_ ' .; ::_;
-:_;:_;`.__.'`.__;`.__;`.__.': ;  `.__.__.'`.__.':_;  `.__;`.__.':_;
-                            ;'
+$ figlet -f slant Hello, world!
+    __  __     ____                               __    ____
+   / / / /__  / / /___       _      ______  _____/ /___/ / /
+  / /_/ / _ \/ / / __ \     | | /| / / __ \/ ___/ / __  / /
+ / __  /  __/ / / /_/ /     | |/ |/ / /_/ / /  / / /_/ /_/
+/_/ /_/\___/_/_/\____( )    |__/|__/\____/_/  /_/\__,_(_)
+                     |/
 ```
 
 ## Font Examples
 
-Enjoy the fonts below.
+The following examples are broken down into three categories. These are
+Standard, International and Contributed fonts.
 
 ### Standard Fonts
 
