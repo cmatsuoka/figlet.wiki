@@ -1,4 +1,4 @@
-The following Bash script, created by [Justin Hartman][author] was used to 
+The following Bash script, created by [Justin Hartman][author], was used to 
 create the [[FIGlet Example Fonts and Usage|FIGlet-Example-Fonts-and-Usage]] 
 page. 
 
@@ -36,8 +36,8 @@ export TEXT PATH FIGLET
 # Generates the Table of Contents.
 table_of_contents()
 {
-    echo -e "The following list is an example of the output of all the fonts available" > "${PATH}"
-    echo -e "in FIGlet.\n" >> "${PATH}"
+    echo -e "The following list is an example of the output of all the fonts available in" > "${PATH}"
+    echo -e "FIGlet.\n" >> "${PATH}"
     echo -e "- [Font Usage](#font-usage)" >> "${PATH}"
     echo -e "- [Font Examples](#font-examples)" >> "${PATH}"
     echo -e "  - [Standard Fonts](#standard-fonts)" >> "${PATH}"
@@ -210,8 +210,8 @@ table_of_contents()
 font_usage()
 {
     echo -e "## Font Usage\n" >> "${PATH}"
-    echo -e "If you would like to use any of these fonts, simply specify the" >> "${PATH}"
-    echo -e "\`-f\` flag followed by the font name from within your terminal window.\n" >> "${PATH}"
+    echo -e "If you would like to use any of these fonts, simply specify the \`-f\` flag" >> "${PATH}"
+    echo -e "followed by the font name from within your terminal window.\n" >> "${PATH}"
     echo -e "Here is an example output using the \`stop\` font:\n" >> "${PATH}"
     echo -e "\`\`\`console" >> "${PATH}"
     echo -e "$ figlet -f stop Hello, world!" >> "${PATH}"
@@ -234,8 +234,8 @@ font_usage()
     echo -e "                     |/" >> "${PATH}"
     echo -e "\`\`\`\n" >> "${PATH}"
     echo -e "## Font Examples\n" >> "${PATH}"
-    echo -e "The following examples are broken down into three categories. These are" >> "${PATH}"
-    echo -e "Standard, International and Contributed fonts.\n" >> "${PATH}"
+    echo -e "The following examples are broken down into three categories. These are Standard" >> "${PATH}"
+    echo -e ", International and Contributed fonts.\n" >> "${PATH}"
 }
 
 # Generates the Standard Fonts.
