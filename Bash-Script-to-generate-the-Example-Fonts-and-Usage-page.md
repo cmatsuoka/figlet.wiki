@@ -1,5 +1,3 @@
-# Bash Script to generate the Example Fonts and Usage page
-
 The following Bash script, created by [Justin Hartman][author] was used to 
 create the [[FIGlet Example Fonts and Usage|FIGlet-Example-Fonts-and-Usage]] 
 page. 
